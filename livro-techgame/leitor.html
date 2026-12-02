@@ -1,0 +1,103 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#087553"><meta name="description" content="Livro digital interativo de projetos estudantis. Inovação, protagonismo e conhecimento compartilhado."><title>Livro Digital | Biblioteca Digital 2026</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="temas-projetos.css"><style id="reader-only-v29">
+html,body{background:#f7fbff!important;min-height:0!important}
+body{margin:0!important;padding:0!important;overflow-x:hidden!important}
+body>.skip-link,body>header.top,body>section.hero,body>div.color-wave,
+main.main-shell>section.explore,main.main-shell>.info-grid,
+main.main-shell>section.info-grid,body>footer.site-footer,
+main.main-shell>footer.site-footer{display:none!important}
+main.main-shell{display:block!important;width:100%!important;max-width:none!important;
+  margin:0!important;padding:0!important;background:transparent!important;
+  min-height:0!important;box-shadow:none!important}
+main.main-shell>.reader-shell,section.reader-shell{display:block!important;width:100%!important;
+  max-width:none!important;margin:0!important;padding:clamp(12px,2vw,26px)!important;
+  border:0!important;border-radius:18px!important;box-shadow:none!important;
+  background:#f9fcff!important}
+.reader-header{margin-top:0!important}
+.control-panel,.reader-content,.reader-bottom{max-width:100%!important}
+#stage{max-width:100%!important}
+@media(max-width:680px){main.main-shell>.reader-shell{padding:8px!important}}
+</style></head><body>
+<a class="skip-link" href="#livro">Ir diretamente para a leitura do livro</a>
+<header class="top"><div class="top-inner"><a class="site-brand" href="#inicio" aria-label="Ir ao início"><span class="brand-symbol" aria-hidden="true">✦</span><span>Biblioteca <b>Digital</b><small>2026 · Projetos estudantis</small></span></a><nav aria-label="Menu principal" class="site-nav"><a href="#inicio">Início</a><a href="#sobre">Projeto</a><a href="#livro">Livro digital</a><a href="#links">Links</a><a href="#equipe">Equipe</a></nav></div></header>
+<section class="hero" id="inicio"><div class="hero-wrap"><div class="hero-copy"><div class="hero-kicker">✦ Biblioteca Digital 2026</div><div class="hero-words"><span>Ideias que ganham vida</span><h1 class="heading" id="heading">Projeto dos Estudantes</h1></div><p class="hero-sub" id="subtitle"></p><p class="hero-message">Criatividade, tecnologia e protagonismo juvenil transformando ideias em projetos reais.</p><div class="hero-tags"><span>🚀 Protagonismo</span><span>💡 Criatividade</span><span>🌿 Impacto</span><span>✨ Inovação</span></div><div class="hero-context"><span id="institution">Biblioteca Digital de Projetos</span><span id="course"></span><span id="schoolYear"></span></div></div><div class="hero-media"><img id="projectHeroArt" src="imagens/juventude-hero.webp" alt="Imagem de apresentação do projeto estudantil" loading="eager"><span class="hero-bubble bub-a" aria-hidden="true">✦</span><span class="hero-bubble bub-b" aria-hidden="true">✳</span></div></div></section><div class="color-wave" aria-hidden="true"></div>
+<main class="main-shell"><section class="explore" id="links"><div class="section-intro"><div><span class="section-kicker">CONHEÇA O PROJETO</span><h2>Explore, descubra, inspire-se <span aria-hidden="true">✦</span></h2><p>Do código à demonstração: os recursos da equipe reunidos aqui.</p></div><span class="mini-stamp">Feito por estudantes · 2026</span></div><div class="link-grid">
+<a id="repoLink" class="link-card card-github" target="_blank" rel="noopener noreferrer" aria-label="Abrir repositório GitHub do projeto"><span class="card-icon" aria-hidden="true">⌘</span><span class="card-content"><strong>Repositório GitHub</strong><small>Conheça os códigos, versões e contribuições da equipe.</small></span><span class="card-cta">Acessar ↗</span></a>
+<a id="appLink" class="link-card card-software" target="_blank" rel="noopener noreferrer" aria-label="Abrir software ou deploy do projeto"><span class="card-icon" aria-hidden="true">⌘</span><span class="card-content"><strong>Software / Deploy</strong><small>Abra a aplicação e conheça a solução na prática.</small></span><span class="card-cta">Explorar ↗</span></a>
+<a id="videoLink" class="link-card card-video" target="_blank" rel="noopener noreferrer" aria-label="Assistir ao vídeo do projeto"><span class="card-icon" aria-hidden="true">▶</span><span class="card-content"><strong>Vídeo do Projeto</strong><small>Veja a apresentação, os testes e os resultados.</small></span><span class="card-cta">Assistir ↗</span></a>
+</div><p id="noLinks" class="no-links" hidden>Os links deste projeto ainda não foram cadastrados.</p></section>
+<section class="reader-shell" id="livro" aria-label="Leitor digital interativo"><div class="reader-header"><div><span class="section-kicker">📖 EXPERIÊNCIA DE LEITURA</span><h2>Livro digital <span id="bookName"></span></h2><p>Folheie as páginas e descubra o projeto completo.</p></div><a class="pdf-shortcut" id="pdfLink" href="documentos/projeto.pdf" target="_blank" rel="noopener noreferrer">↗ Abrir PDF original</a></div>
+<div class="control-panel"><div class="control-group"><span class="control-label">NAVEGAÇÃO</span><div class="actions"><button id="prev">← Anterior</button><button class="primary" id="next">Próxima →</button><select id="toc" aria-label="Ir para uma seção do livro"><option value="0">Ir para uma seção</option></select></div></div><div class="control-group"><span class="control-label">ACESSIBILIDADE E ÁUDIO</span><div class="actions"><button id="sound" aria-pressed="false">🔇 Ativar som</button><button id="test">♪ Testar som</button><button id="linear">☷ Leitura linear</button><button id="contrast" aria-pressed="false">◐ Alto contraste</button><button id="zoom">A+ Ampliar</button></div></div></div>
+<div class="reader-content"><div class="warning" role="alert" id="warning"></div><div id="status" class="status" aria-live="polite">Preparando o livro…</div><div aria-label="Carregamento do livro" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="load-progress" id="loadProgress" role="progressbar"><div class="load-progress-fill" id="loadProgressFill"></div><span id="loadProgressText">0%</span></div><section aria-label="Páginas do livro" class="stage" id="stage"><div class="book loading-cover" id="book"><article class="page cover" data-density="hard" id="cover"><img alt="Capa personalizada do projeto" class="coverArtwork" hidden="" id="coverArtwork"/><div class="coverInner"><img alt="Identidade da instituição" class="themeLogo" hidden="" id="themeLogo"/><div class="topnote" id="coverSchool">PROJETO INTEGRADOR II</div><div><div class="orn">❦</div><h2 id="coverTitle">NOME DO PROJETO</h2><p id="coverSub"></p></div><div class="by"><span id="coverAuthors"></span><p id="coverMentor"></p><small id="coverCity"></small></div></div></article></div></section><section class="linear" id="linearView"><iframe id="pdfFrame" title="Documento original em leitura contínua"></iframe></section></div>
+<div class="reader-bottom"><div class="bottom"><button id="first">⟪ Primeira</button><label for="pageNo">Página</label><input id="pageNo" type="number" value="1" min="1" aria-label="Número da página"><button id="goPage">Ir</button><button id="last">Última ⟫</button></div><span class="bottom-caption">✦ Histórias, descobertas e tecnologia em cada página</span></div><details class="notes"><summary>Acessibilidade, navegação e créditos</summary><p>Use as setas ← e → do teclado para folhear. Para busca, seleção de texto, leitores de tela e zoom detalhado, abra o PDF original ou utilize a leitura linear. O som inicia desativado. A opção de alto contraste modifica os controles do site, não altera as páginas do PDF.</p><p>Os capítulos seguem a estrutura do Modelo de Documentação do Projeto V3. O conteúdo é de responsabilidade dos autores de cada equipe. Revise a presença de dados pessoais, autorizações de imagem e direitos antes de publicar.</p></details></section>
+<div class="info-grid"><section class="info-card" id="sobre"><span class="section-kicker">SOBRE O PROJETO</span><h2>Uma ideia, muitas possibilidades 🌱</h2><p id="projectSummary"></p><div class="info-tags"><span>Projeto estudantil</span><span>Aprendizagem ativa</span><span>Tecnologia</span></div></section><section class="info-card team-card" id="equipe"><span class="section-kicker">QUEM FAZ ACONTECER</span><h2>Equipe protagonista ✨</h2><ul id="teamList"></ul><p id="mentorLine"></p></section></div>
+</main><footer class="site-footer"><div><strong>✦ Biblioteca Digital 2026</strong><p>Projetos que transformam ideias em impacto.</p><small id="footer"></small></div><a href="#inicio">Voltar ao topo ↑</a></footer>
+<script src="config.js"></script><script>
+(function(){
+ const cfg=window.LIVRO_CONFIG||{};
+ const art=document.getElementById('projectHeroArt');
+ if(art){
+   if(cfg.imagemProjeto){
+     art.src=cfg.imagemProjeto;
+     art.alt='Arte enviada pela equipe do projeto '+(cfg.titulo||'');
+     art.style.objectFit=['contain','cover'].includes(cfg.ajusteImagem)?cfg.ajusteImagem:'contain';
+     art.style.objectPosition=['center','top','bottom','left','right'].includes(cfg.posicaoImagem)?cfg.posicaoImagem:'center';
+     art.closest('.hero-media').classList.add('custom-art');
+     if(cfg.semEnfeitesImagem!==false)art.closest('.hero-media').classList.add('without-decor');
+   }
+ }
+ const theme=String(cfg.temaPagina||'padrao');
+ const safe=['padrao','ecoscanner','braille-up','mce','quizly','bibliohub','realimenta','tech-game'];
+ document.documentElement.dataset.projectTheme=safe.includes(theme)?theme:'padrao';
+ const descriptions={
+  'ecoscanner':['Inovação sustentável feita por estudantes','Inteligência artificial e consciência ambiental: tecnologia para transformar o futuro.',['♻ Sustentabilidade','🤖 Inteligência artificial','🌎 Consciência ambiental','✨ Protagonismo']],
+  'braille-up':['Aprender um ponto por vez','Acessibilidade, inclusão e aprendizagem: tecnologia que aproxima pessoas.',['💜 Inclusão','⠿ Sistema Braille','📚 Aprendizagem','✨ Protagonismo']],
+  'mce':['Tecnologia a serviço da escola','Monitoramento de computadores e notebooks para uma escola mais organizada.',['🖥 Equipamentos','📊 Monitoramento','🛠 Gestão','✨ Inovação']],
+  'quizly':['Aprender pode ser uma aventura','Desafios, fases e conquistas para preparar estudantes para o vestibular.',['🎮 Gamificação','🏆 Conquistas','📚 Vestibular','✨ Desafios']],
+  'bibliohub':['Histórias e conhecimento ao alcance','Uma biblioteca escolar mais organizada para encontrar obras com facilidade.',['📖 Leitura','🔎 Busca','🏫 Biblioteca','✨ Descobertas']],
+  'realimenta':['Alimentação consciente transforma','Planejamento da merenda e redução do desperdício com participação estudantil.',['🥗 Merenda','🌿 Sustentabilidade','🤝 Comunidade','✨ Cuidado']],
+  'tech-game':['Aprender, jogar e imaginar','Criatividade, tecnologia e desafios em uma aventura educacional.',['🕹 Jogos','🎯 Missões','🌟 Criatividade','✨ Aprendizagem']]
+ };
+ const d=descriptions[theme];if(!d)return;
+ const eyebrow=document.querySelector('.hero-words > span'); if(eyebrow)eyebrow.textContent=d[0];
+ const message=document.querySelector('.hero-message'); if(message)message.textContent=d[1];
+ const tags=document.querySelectorAll('.hero-tags span');d[2].forEach((t,i)=>{if(tags[i])tags[i].textContent=t});
+ const kicker=document.querySelector('.hero-kicker');if(kicker)kicker.textContent='✦ '+(cfg.titulo||'Projeto')+' · Biblioteca Digital 2026';
+})();</script><script>
+/* Identidade visual; o mecanismo original PDF.js + PageFlip continua no app.js */
+(()=>{const c=window.LIVRO_CONFIG||{};const $=id=>document.getElementById(id);$('bookName').textContent=c.titulo?'— '+c.titulo:'';$('projectSummary').textContent=c.resumo||'Documentação desenvolvida por estudantes para apresentar a proposta, a pesquisa e os resultados deste projeto.';const team=$('teamList');for(const author of c.autores||[]){const li=document.createElement('li');li.textContent=author;team.appendChild(li)}if(!team.children.length){const li=document.createElement('li');li.textContent='Autores identificados na documentação do projeto';team.appendChild(li)}$('mentorLine').textContent=c.orientador?'Orientação: '+c.orientador:'';})()
+</script><script>
+/* Carregador original V20; preservado para manter o carregamento progressivo e fallback */
+/* Versão 8 otimizada: bibliotecas de folhear carregadas sem bloquear a capa. */
+(function(){
+ const s=document.getElementById('status'),p=document.getElementById('loadProgress'),bar=document.getElementById('loadProgressFill'),label=document.getElementById('loadProgressText');
+ const cfg=window.LIVRO_CONFIG||{};
+ function note(t){if(s)s.textContent=t}
+ function progress(v,t){if(p){p.hidden=false;p.setAttribute('aria-valuenow',String(v))}if(bar)bar.style.width=v+'%';if(label)label.textContent=v+'%';if(t)note(t+' · '+v+'%')}
+ // Preparação visível sem transformar percentuais em cronômetros falsos.
+ progress(3,'Capa disponível. Verificando recursos de leitura');
+ const script=(url,ms)=>new Promise((resolve,reject)=>{
+   const e=document.createElement('script');let done=false;
+   const timer=setTimeout(()=>{if(done)return;done=true;e.remove();reject(Error('Tempo limite ao carregar a biblioteca de leitura'))},ms);
+   e.onload=()=>{if(done)return;done=true;clearTimeout(timer);resolve()};
+   e.onerror=()=>{if(done)return;done=true;clearTimeout(timer);reject(Error('Biblioteca de leitura indisponível'))};
+   e.src=url;e.async=true;document.head.appendChild(e);
+ });
+ function nativeFallback(error){
+   if(window.__bookInitialized)return;
+   const msg=document.getElementById('warning');if(msg){msg.style.display='block';msg.textContent='Leitura de PDF disponível sem animação neste navegador. '+(error?error.message:'')}
+   // Preserva a capa, deixando o leitor nativo logo abaixo.
+   const linear=document.getElementById('linearView'),frame=document.getElementById('pdfFrame');
+   if(linear&&frame){linear.style.display='block';if(!cfg.previewDirect&&!cfg.previewSession){frame.src=cfg.pdf||'documentos/projeto.pdf';}else{frame.srcdoc='<p style="font:16px system-ui;padding:18px">Abra o PDF original pela opção acima ou use o livro publicado.</p>';}}
+   if(p)p.hidden=true;note('Capa exibida. Leitura disponível; animação indisponível neste ambiente.');
+ }
+ (async()=>{
+  try{
+   await script('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',8000);
+   progress(7,'Biblioteca de PDF carregada');
+   await script('https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js',8000);
+   progress(9,'Preparando animação');
+   window.__bookInitialized=true;
+   await script('app.js',8000);
+  }catch(e){nativeFallback(e)}
+ })();
+})();</script></body></html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Projeto Tech-Game — prévia cinematográfica da Biblioteca Digital 2026"><title>TechGame — Biblioteca Digital 2026</title><link rel="stylesheet" href="assets/style.css"><style>:root{--color:#63d8ff;--accent:#6ef4b5;--bg:#081b37}</style><style>.livro-integrado{padding:14px;border-radius:24px;background:rgba(255,255,255,.88);border:1px solid #e3edf3;box-shadow:0 20px 45px #15314620}.livro-integrado iframe{display:block;border:0;border-radius:18px;width:100%;height:min(86vh,940px);min-height:600px;background:#fff}.livro-toolbar{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px}.livro-toolbar a{display:inline-block;background:linear-gradient(135deg,#135e94,#0d9f8f);color:#fff;padding:11px 16px;border-radius:14px;font-size:15px;font-weight:850}.livro-standin{min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#f5f8ff;color:#173c56;border-radius:18px;padding:18px}.livro-standin strong{font-size:22px}.livro-integrado p{color:#546e7c}@media(max-width:660px){.livro-integrado iframe{height:640px;min-height:500px}}</style><script src="config.js"></script></head><body>
+<div class="fullbg" id="fullbg" aria-hidden="true"><div class="moving-photos"><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt=""><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt=""><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt=""></div><video id="bgvideo" muted="" autoplay="" loop="" playsinline="" preload="metadata" poster="assets/tech-game-poster.jpg"><source src="videos/tech-game.mp4" type="video/mp4"></video><div class="veil"></div></div>
+<header class="topbar"><div class="wrap navtop"><a class="brand" href="#inicio">Início</a><nav class="menu" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#destaques">Destaques</a><a href="#explorar">Explorar</a><a href="#livro">Livro digital</a><a class="outline" href="#inicio">Início</a></nav></div></header>
+<main id="inicio"><section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">DESENVOLVIMENTO &amp; EXPERIÊNCIAS DIGITAIS / 2026</div><h1>TechGame<em>A próxima aventura começa com uma ideia.</em></h1><p class="intro">Criatividade e programação se encontram em uma experiência lúdica em que estudantes constroem mundos e soluções.</p><div class="tags"><span class="tag">Jogos</span><span class="tag">Criatividade</span><span class="tag">Tecnologia</span></div><div class="button-row"><a href="#livro" class="cta-btn">Conhecer o livro digital <span>↗</span></a><a href="#destaques" class="cta-btn secondary">Explorar o projeto ↓</a></div><div class="control-panel"><button type="button" class="pause" id="pause" onclick="toggleMotion()">⏸ Pausar vídeo de fundo</button><label style="font-size:12px;color:#a7c9d4" for="ownVideo">Usar vídeo próprio:</label><input type="file" accept="video/mp4,video/webm" id="ownVideo" aria-label="Substituir vídeo demonstrativo" onchange="chooseVideo(event)"></div></div><div class="media-frame"><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt="Arte ilustrativa do projeto Tech-Game"><div class="label-float">✦ Projeto desenvolvido por estudantes</div><div class="spark">◆</div></div></div><span class="scroll-note">↓ DESCUBRA MAIS</span></section>
+<section class="content" id="destaques"><div class="wrap"><div class="section-head"><div class="eyebrow">CONHEÇA O PROJETO</div><h2>Imagens que mostram a força de uma ideia.</h2><p>Três momentos do universo de Tech-Game — fotografias e cenas para comunicar a essência da equipe em uma apresentação marcante.</p></div><div class="photo-grid"><article class="photo-card"><img loading="lazy" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt="Imagem ilustrativa da temática Universo de jogos" decoding="async"><div class="photo-body"><small>Missões e descobertas</small><h3>Universo de jogos</h3></div></article><article class="photo-card"><img loading="lazy" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt="Imagem ilustrativa da temática Programação criativa" decoding="async"><div class="photo-body"><small>Da ideia ao código</small><h3>Programação criativa</h3></div></article><article class="photo-card"><img loading="lazy" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt="Imagem ilustrativa da temática Juntos na próxima fase" decoding="async"><div class="photo-body"><small>Colaboração e protagonismo</small><h3>Juntos na próxima fase</h3></div></article></div></div></section>
+<section class="content glass-section"><div class="wrap"><div class="section-head"><div class="eyebrow">PROTAGONISMO JUVENIL</div><h2>Ideias que saem do papel e ganham vida.</h2><p>Criatividade, colaboração e propósito: uma experiência de aprendizagem que valoriza o caminho percorrido pelos estudantes.</p></div><div class="features"><article class="feature"><div class="f-icon">✦</div><strong>Universo de jogos</strong><p>Missões e descobertas — uma experiência construída pelos estudantes.</p></article><article class="feature"><div class="f-icon">◆</div><strong>Programação criativa</strong><p>Da ideia ao código — uma experiência construída pelos estudantes.</p></article><article class="feature"><div class="f-icon">★</div><strong>Juntos na próxima fase</strong><p>Colaboração e protagonismo — uma experiência construída pelos estudantes.</p></article></div></div></section>
+<section class="content" id="explorar"><div class="wrap"><div class="section-head"><div class="eyebrow">EXPLORE A ENTREGA</div><h2>Três caminhos para conhecer tudo.</h2><p>Explore o código-fonte, experimente o software e conheça a apresentação do projeto.</p></div><div class="links"><a href="https://github.com/educacaoprofissional/Tech-Game" class="link-card github" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub"><span class="status">ACESSAR ↗</span><strong>GitHub</strong><small>Código-fonte e colaboração</small></a><a href="https://tech-game-jdm4.onrender.com/" class="link-card deploy" target="_blank" rel="noopener noreferrer" aria-label="Abrir Software / Deploy"><span class="status">ACESSAR ↗</span><strong>Software / deploy</strong><small>Conheça a aplicação desenvolvida</small></a><a href="https://youtu.be/vw733C_r-g8" class="link-card video" target="_blank" rel="noopener noreferrer" aria-label="Abrir Vídeo da equipe"><span class="status">ACESSAR ↗</span><strong>Vídeo da equipe</strong><small>Apresentação e demonstração</small></a></div></div></section>
+<section class="content glass-section" id="livro"><div class="wrap"><div class="section-head"><div class="eyebrow">DOCUMENTAÇÃO INTERATIVA</div><h2>O livro digital é parte da experiência.</h2><p>Leia a documentação desenvolvida pela equipe. Consulte o PDF original ou folheie as páginas com os recursos de acessibilidade do leitor.</p></div><div class="livro-integrado"><div class="livro-toolbar"><a href="leitor.html#livro" target="_blank" rel="noopener noreferrer">↗ Abrir leitor em tela cheia</a><a href="documentos/projeto.pdf" target="_blank" rel="noopener noreferrer">↓ Abrir PDF original</a></div><iframe title="Livro digital interativo com efeito de folhear" src="leitor.html#livro" loading="lazy" allowfullscreen=""></iframe></div></div></section></main>
+<footer class="footer"><div class="wrap foot"><div>TechGame • Biblioteca Digital 2026 • 2026</div><div>Modelo independente para aprovação</div></div></footer>
+<script>
+let mediaUrl=null,modePause=false,page=0;const vid=document.getElementById('bgvideo');
+function toggleMotion(){modePause=!modePause;const b=document.getElementById('pause');if(modePause){vid.pause();document.getElementById('fullbg').classList.add('paused');b.textContent='▶ Retomar vídeo de fundo'}else{vid.play().catch(()=>{});document.getElementById('fullbg').classList.remove('paused');b.textContent='⏸ Pausar vídeo de fundo'}}
+function chooseVideo(e){const f=e.target.files?.[0];if(!f)return;if(mediaUrl)URL.revokeObjectURL(mediaUrl);document.body.classList.add('videoreal');mediaUrl=URL.createObjectURL(f);vid.src=mediaUrl;vid.load();modePause=false;document.getElementById('fullbg').classList.remove('paused');document.getElementById('pause').textContent='⏸ Pausar vídeo de fundo';vid.play().catch(()=>{})}
+function showMessage(){alert('Este é um modelo de aprovação. O aluno preencherá os links reais no gerador definitivo.')}
+function demoBook(d){page=Math.max(0,Math.min(2,page+d));const stage=document.getElementById('mockbook');const titles=['Da ideia ao desenvolvimento','Pesquisa e programação','Resultados e apresentações'];stage.lastElementChild.innerHTML='<div><h4>'+titles[page]+'</h4><p>Prévia ilustrativa do livro: as páginas verdadeiras serão carregadas do PDF enviado pelo aluno.</p></div>'}
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){vid.pause();document.getElementById('fullbg').classList.add('paused');modePause=true;document.getElementById('pause').textContent='▶ Retomar vídeo de fundo'}
+</script><script>
+/* Toque nos cards: realce transitório sem exigir hover nem bloquear navegação. */
+(function(){
+  const cards=document.querySelectorAll('.photo-card,.feature,.link-card');
+  cards.forEach(card=>{
+    let clear;
+    card.addEventListener('pointerdown', e=>{
+      if(e.pointerType==='mouse') return;
+      clearTimeout(clear); card.classList.add('is-touched');
+    },{passive:true});
+    const reset=()=>{clearTimeout(clear); clear=setTimeout(()=>card.classList.remove('is-touched'),580);};
+    card.addEventListener('pointerup',reset,{passive:true});
+    card.addEventListener('pointercancel',reset,{passive:true});
+    card.addEventListener('pointerleave',reset,{passive:true});
+  });
+})();
+</script>
+<script>
+/* Painéis de texto também recebem feedback visual ao toque, sem bloquear rolagem ou links. */
+(function(){
+ document.querySelectorAll('.section-head,.hero-grid>div:first-child,.book-head').forEach(panel=>{
+  let cleanup;
+  panel.addEventListener('pointerdown',e=>{
+   if(e.pointerType==='mouse')return;
+   clearTimeout(cleanup);
+   panel.classList.add('is-touched');
+  },{passive:true});
+  const reset=()=>{
+   clearTimeout(cleanup);
+   cleanup=setTimeout(()=>panel.classList.remove('is-touched'),750);
+  };
+  panel.addEventListener('pointerup',reset,{passive:true});
+  panel.addEventListener('pointercancel',reset,{passive:true});
+  panel.addEventListener('pointerleave',reset,{passive:true});
+ });
+})();
+</script>
+</body></html>
